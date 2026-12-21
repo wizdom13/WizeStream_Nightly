@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T02:46:54Z",
+  "updatedAt": "2026-12-21T02:37:32Z",
   "assets": {
     "753148553": {
       "name": "WizeStream-nightly-20261116-b616b7f-x86_64.apk",
@@ -156,114 +156,122 @@
     },
     "774149296": {
       "name": "WizeStream-nightly-20261121-8d2536a-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "774149292": {
       "name": "WizeStream-nightly-20261121-8d2536a.apk",
-      "downloads": 7
+      "downloads": 8
     },
     "777606048": {
       "name": "WizeStream-nightly-20261122-81cd731-x86_64.apk",
-      "downloads": 2
+      "downloads": 3
     },
     "777606049": {
       "name": "WizeStream-nightly-20261122-81cd731.apk",
-      "downloads": 10
+      "downloads": 11
     },
     "781236585": {
       "name": "WizeStream-nightly-20261123-301550f-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "781236584": {
       "name": "WizeStream-nightly-20261123-301550f.apk",
-      "downloads": 9
+      "downloads": 10
     },
     "785397597": {
       "name": "WizeStream-nightly-20261124-22d2c2b-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "785397595": {
       "name": "WizeStream-nightly-20261124-22d2c2b.apk",
-      "downloads": 9
+      "downloads": 10
     },
     "789751674": {
       "name": "WizeStream-nightly-20261125-2b1750c-x86_64.apk",
-      "downloads": 2
+      "downloads": 3
     },
     "789751675": {
       "name": "WizeStream-nightly-20261125-2b1750c.apk",
-      "downloads": 10
+      "downloads": 11
     },
     "794001804": {
       "name": "WizeStream-nightly-20261126-ee4f60d-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "794001806": {
       "name": "WizeStream-nightly-20261126-ee4f60d.apk",
-      "downloads": 8
+      "downloads": 9
     },
     "798626588": {
       "name": "WizeStream-nightly-20261127-781cdc9-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "798626587": {
       "name": "WizeStream-nightly-20261127-781cdc9.apk",
-      "downloads": 10
+      "downloads": 11
     },
     "802893674": {
       "name": "WizeStream-nightly-20261128-8e65ea4-x86_64.apk",
-      "downloads": 2
+      "downloads": 3
     },
     "802893675": {
       "name": "WizeStream-nightly-20261128-8e65ea4.apk",
-      "downloads": 10
+      "downloads": 12
     },
     "806809358": {
       "name": "WizeStream-nightly-20261129-3d82eb1-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "806809351": {
       "name": "WizeStream-nightly-20261129-3d82eb1.apk",
-      "downloads": 8
+      "downloads": 9
     },
     "810816640": {
       "name": "WizeStream-nightly-20261130-ad227b7-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "810816641": {
       "name": "WizeStream-nightly-20261130-ad227b7.apk",
-      "downloads": 9
+      "downloads": 11
     },
     "815479608": {
       "name": "WizeStream-nightly-20261201-8ac7891-x86_64.apk",
-      "downloads": 1
+      "downloads": 2
     },
     "815479607": {
       "name": "WizeStream-nightly-20261201-8ac7891.apk",
-      "downloads": 5
+      "downloads": 6
     },
     "820275190": {
       "name": "WizeStream-nightly-20261202-73ae2a9-x86_64.apk",
-      "downloads": 3
+      "downloads": 5
     },
     "820275192": {
       "name": "WizeStream-nightly-20261202-73ae2a9.apk",
-      "downloads": 13
+      "downloads": 14
     },
     "825202716": {
       "name": "WizeStream-nightly-20261203-d97287c-x86_64.apk",
-      "downloads": 2
+      "downloads": 3
     },
     "825202720": {
       "name": "WizeStream-nightly-20261203-d97287c.apk",
-      "downloads": 16
+      "downloads": 18
     },
     "839198402": {
       "name": "WizeStream-nightly-20261206-2f8e865-x86_64.apk",
-      "downloads": 0
+      "downloads": 6
     },
     "839198403": {
       "name": "WizeStream-nightly-20261206-2f8e865.apk",
+      "downloads": 33
+    },
+    "913637903": {
+      "name": "WizeStream-nightly-20261221-3b91736-x86_64.apk",
+      "downloads": 0
+    },
+    "913637904": {
+      "name": "WizeStream-nightly-20261221-3b91736.apk",
       "downloads": 0
     }
   }
