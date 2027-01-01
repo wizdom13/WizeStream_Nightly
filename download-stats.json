@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T02:55:17Z",
+  "updatedAt": "2027-01-01T02:53:37Z",
   "assets": {
     "753148553": {
       "name": "WizeStream-nightly-20261116-b616b7f-x86_64.apk",
@@ -308,10 +308,18 @@
     },
     "969004891": {
       "name": "WizeStream-nightly-20261230-eb4f202-x86_64.apk",
-      "downloads": 0
+      "downloads": 1
     },
     "969004892": {
       "name": "WizeStream-nightly-20261230-eb4f202.apk",
+      "downloads": 15
+    },
+    "981482013": {
+      "name": "WizeStream-nightly-20270101-93c9528-x86_64.apk",
+      "downloads": 0
+    },
+    "981482018": {
+      "name": "WizeStream-nightly-20270101-93c9528.apk",
       "downloads": 0
     }
   }
